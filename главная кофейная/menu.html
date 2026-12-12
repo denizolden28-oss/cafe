@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>☕ Кофейня «Осторожно: горячо» — Меню</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="body-menu">
+  <header class="header">
+    <div class="logo">☕ Кофейня «Осторожно: горячо»</div>
+    <div class="header-right">
+      <nav id="mainNav">
+
+      <a href="index.html">Главная</a>
+      <a href="menu.html" class="active">Меню</a>
+      <a href="order.html">Заказ</a>
+      </nav>
+      <button class="cart-btn" id="cartBtn" title="Перейти в корзину">
+        🛒 <span class="cart-badge" id="cartBadge">0</span>
+      </button>
+      <button class="burger" id="burger" aria-label="Открыть меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+  </header>
+
+  <section class="section">
+    <div class="menu-area">
+      <h2>Меню</h2>
+
+      <!-- Быстрые ссылки по разделам -->
+      <nav class="menu-nav">
+        <a href="#coffee">Кофе</a>
+        <a href="#tea">Чай</a>
+        <a href="#desserts">Десерты</a>
+        <a href="#breakfasts">Завтраки</a>
+      </nav>
+
+      <!-- Кофе -->
+      <div class="menu-category" id="coffee">
+        <h3>Кофе</h3>
+        <p class="category-note">Зерна обжариваем сами, варим на свежей воде</p>
+        <div class="cards">
+          <div class="card">
+            <h3>Эспрессо</h3>
+            <p>Классический крепкий, двойная порция зерна</p>
+            <div class="card-footer">
+              <span class="price">120 ₽</span>
+              <button class="add-btn" data-name="Эспрессо" data-price="120">В корзину</button>
+            </div>
+          </div>
+          <div class="card">
+            <h3>Капучино</h3>
+            <p>Нежная молочная пенка и насыщенный вкус</p>
+            <div class="card-footer">
+              <span class="price">180 ₽</span>
+              <button class="add-btn" data-name="Капучино" data-price="180">В корзину</button>
+            </div>
+          </div>
+          <div class="card">
+            <h3>Латте</h3>
+            <p>Мягкий, с большим количеством молока</p>
+            <div class="card-footer">
+              <span class="price">190 ₽</span>
+              <button class="add-btn" data-name="Латте" data-price="190">В корзину</button>
+            </div>
+          </div>
+          <div class="card">
+            <h3>Раф</h3>
+            <p>Сливочный, ванильный — наш хит</p>
+            <div class="card-footer">
+              <span class="price">220 ₽</span>
+              <button class="add-btn" data-name="Раф" data-price="220">В корзину</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Чай -->
+      <div class="menu-category" id="tea">
+        <h3>Чай</h3>
+        <p class="category-note">Листовой, завариваем в чайнике</p>
+        <div class="cards">
+          <div class="card">
+            <h3>Чёрный чай</h3>
+            <p>Классический, с бергамотом или без</p>
+            <div class="card-footer">
+              <span class="price">110 ₽</span>
+              <button class="add-btn" data-name="Чёрный чай" data-price="110">В корзину</button>
+            </div>
+          </div>
+          <div class="card">
+            <h3>Зелёный чай</h3>
+            <p>Лёгкий и освежающий</p>
+            <div class="card-footer">
+              <span class="price">110 ₽</span>
+              <button class="add-btn" data-name="Зелёный чай" data-price="110">В корзину</button>
+            </div>
+          </div>
+          <div class="card">
+            <h3>Облепиховый чай</h3>
+            <p>Согревающий, с мёдом и апельсином</p>
+            <div class="card-footer">
+              <span class="price">180 ₽</span>
+              <button class="add-btn" data-name="Облепиховый чай" data-price="180">В корзину</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Десерты -->
+      <div class="menu-category" id="desserts">
+        <h3>Десерты</h3>
+        <p class="category-note">Печём сами каждое утро</p>
+        <div class="cards">
+          <div class="card">
+            <h3>Круассан</h3>
+            <p>Хрустящий, с масляной ноткой</p>
+            <div class="card-footer">
+              <span class="price">130 ₽</span>
+              <button class="add-btn" data-name="Круассан" data-price="130">В корзину</button>
+            </div>
+          </div>
+          <div class="card">
+            <h3>Чизкейк</h3>
+            <p>Нежный, на песочной основе</p>
+            <div class="card-footer">
+              <span class="price">240 ₽</span>
+              <button class="add-btn" data-name="Чизкейк" data-price="240">В корзину</button>
+            </div>
+          </div>
+          <div class="card">
+            <h3>Медовик</h3>
+            <p>Домашний, с заварным кремом</p>
+            <div class="card-footer">
+              <span class="price">200 ₽</span>
+              <button class="add-btn" data-name="Медовик" data-price="200">В корзину</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Завтраки -->
+      <div class="menu-category" id="breakfasts">
+        <h3>Завтраки</h3>
+        <p class="category-note">Подаём с 8:00 до 12:00</p>
+        <div class="cards">
+          <div class="card">
+            <h3>Тост с авокадо</h3>
+            <p>Хлеб на закваске, яйцо, соль морская</p>
+            <div class="card-footer">
+              <span class="price">320 ₽</span>
+              <button class="add-btn" data-name="Тост с авокадо" data-price="320">В корзину</button>
+            </div>
+          </div>
+          <div class="card">
+            <h3>Овсяная каша</h3>
+            <p>С ягодами и мёдом</p>
+            <div class="card-footer">
+              <span class="price">220 ₽</span>
+              <button class="add-btn" data-name="Овсяная каша" data-price="220">В корзину</button>
+            </div>
+          </div>
+          <div class="card">
+            <h3>Сырники</h3>
+            <p>Со сметаной и джемом</p>
+            <div class="card-footer">
+              <span class="price">290 ₽</span>
+              <button class="add-btn" data-name="Сырники" data-price="290">В корзину</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Кофейня «Осторожно: горячо» с 8:00 до 22:00.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

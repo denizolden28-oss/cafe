@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>☕ Кофейня «Осторожно: горячо» — Главная</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="logo">☕ Кофейня «Осторожно: горячо»</div>
+    <div class="header-right">
+      <nav id="mainNav">
+
+      <a href="index.html" class="active">Главная</a>
+      <a href="menu.html">Меню</a>
+      <a href="order.html">Заказ</a>
+      </nav>
+      <button class="cart-btn" id="cartBtn" title="Перейти в корзину">
+        🛒 <span class="cart-badge" id="cartBadge">0</span>
+      </button>
+      <button class="burger" id="burger" aria-label="Открыть меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+  </header>
+
+  <!-- Большой слайдер -->
+  <section class="slider" id="slider">
+    <div class="slides">
+      <div class="slide slide-1 active">
+        <div class="slide-content">
+          <h1>Свежий кофе каждое утро</h1>
+          <p>Обжариваем зерна сами — аромат, который невозможно перепутать</p>
+        </div>
+      </div>
+      <div class="slide slide-2">
+        <div class="slide-content">
+          <h1>Завтраки с 8 утра</h1>
+          <p>Круассаны, каши и тосты — идеально к капучино</p>
+        </div>
+      </div>
+      <div class="slide slide-3">
+        <div class="slide-content">
+          <h1>Уютный зал и Wi-Fi</h1>
+          <p>Работайте, читайте или просто отдыхайте — мы не торопим</p>
+        </div>
+      </div>
+    </div>
+
+    <button class="slider-btn prev" aria-label="Предыдущий слайд">&#10094;</button>
+    <button class="slider-btn next" aria-label="Следующий слайд">&#10095;</button>
+    <div class="dots"></div>
+  </section>
+
+  <footer>
+    <p>© 2026 Кофейня «Осторожно: горячо» с 8:00 до 22:00.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
